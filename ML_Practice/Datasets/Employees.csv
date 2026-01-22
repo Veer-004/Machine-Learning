@@ -1,0 +1,11 @@
+ID,Name,Age,Salary,Department,Sex
+1,Ravi,25,50000,HR,Male
+2,Neha,28,,IT,Female
+3,Aman,,50000,Finance,Male
+4,Simran,30,60000,HR,Female
+5,Vikas,35,75000,,Male
+6,Kavya,32,70000,Finance,Female
+7,,35,,IT,
+8,Raj,26,52000,Finance,Male
+9,Meena,,60000,IT,Female
+10,Sneha,31,65000,,Female
